@@ -146,11 +146,9 @@ function verify(path, expected) {
 function extract(archive, outDirPath) {
   if (archive.endsWith('.zip')) {
     if (platform === 'win32') {
-      execFileSync('powershell.exe', [
-        '-NoProfile',
-        '-Command',
-        `Expand-Archive -Force -LiteralPath '${archive}' -DestinationPath '${outDirPath}'`
-      ])
+      // bsdtar (bundled with Windows) reads zip archives; PowerShell Expand-Archive
+      // is not reliably available on CI runners.
+      execFileSync('tar', ['-xf', archive, '-C', outDirPath])
     } else {
       execFileSync('unzip', ['-o', '-q', archive, '-d', outDirPath])
     }
