@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it } from 'vitest'
 import { YtDlpClient } from '../ytdlp'
 
 const tempRoots: string[] = []
+const canSpawnShellScripts = process.platform !== 'win32'
 
 function writeScript(name: string, body: string): string {
   const dir = mkdtempSync(join(tmpdir(), 'oms-ytdlp-'))
@@ -58,7 +59,7 @@ describe('YtDlpClient', () => {
     expect(await client.search('anything')).toEqual([])
   })
 
-  it('parses search JSON and resolves metadata', async () => {
+  it.skipIf(!canSpawnShellScripts)('parses search JSON and resolves metadata', async () => {
     const client = new YtDlpClient(fakeYtDlp())
     const status = await client.status()
     expect(status.ok).toBe(true)
@@ -78,7 +79,7 @@ describe('YtDlpClient', () => {
     expect(info?.id).toBe('abc')
   })
 
-  it('downloads into the requested output base', async () => {
+  it.skipIf(!canSpawnShellScripts)('downloads into the requested output base', async () => {
     const client = new YtDlpClient(fakeYtDlp())
     const dir = mkdtempSync(join(tmpdir(), 'oms-ytdlp-out-'))
     tempRoots.push(dir)
@@ -87,7 +88,7 @@ describe('YtDlpClient', () => {
     expect(file).toBe(`${base}.m4a`)
   })
 
-  it('cancels a running process group', async () => {
+  it.skipIf(!canSpawnShellScripts)('cancels a running process group', async () => {
     const script = writeScript(
       'yt-dlp',
       `#!/bin/sh

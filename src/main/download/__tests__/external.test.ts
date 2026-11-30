@@ -51,7 +51,7 @@ describe('external direct downloads', () => {
     expect(chooseExternalTool(settings, 'spotify', join(tmpdir(), 'oms-empty-venv'))).toBe('spotdl')
   })
 
-  it('spawns the tool with an argument array and finds the audio file', async () => {
+  it.skipIf(process.platform === 'win32')('spawns the tool with an argument array and finds the audio file', async () => {
     const spotdl = fakeSpotdl()
     const settings = settingsWith(spotdl)
     const downloader = new ExternalDownloader({
