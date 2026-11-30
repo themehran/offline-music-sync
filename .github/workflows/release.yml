@@ -1,0 +1,105 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build ${{ matrix.artifact }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            artifact: windows-x64
+            build: npx electron-builder --win nsis --x64 --publish never
+          - os: ubuntu-latest
+            artifact: linux-x64
+            build: npx electron-builder --linux AppImage --x64 --publish never
+          - os: macos-15
+            artifact: macos-arm64
+            build: npx electron-builder --mac dmg --arm64 --publish never
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch pinned tools
+        run: npm run tools:fetch
+
+      - name: Verify tools
+        run: npm run tools:check
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
+      - name: Build app
+        run: npm run build
+
+      - name: Package
+        run: ${{ matrix.build }}
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: |
+            dist/*.exe
+            dist/*.AppImage
+            dist/*.dmg
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: Publish GitHub release
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release-assets/*
+            THIRD_PARTY_NOTICES.md
+          fail_on_unmatched_files: true
+          body: |
+            ## Install
+            - Windows: run the `.exe` installer.
+            - Linux: `chmod +x` the `.AppImage` and run it.
+            - macOS: open the `.dmg`; the build is unsigned, so right-click → Open.
+
+            Bundled license notices are attached and included in the app.
+            Farsi is the default UI; switch to English in Settings.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

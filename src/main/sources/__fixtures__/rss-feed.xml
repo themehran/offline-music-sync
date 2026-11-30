@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>MyBia2Music Search</title>
+    <link>https://mybia2music.com</link>
+    <item>
+      <title>دانلود آهنگ Adele - Hello</title>
+      <link>https://mybia2music.com/adele-hello/</link>
+      <enclosure url="https://mybia2music.com/uploads/Adele%20-%20Hello.mp3" type="audio/mpeg" length="5242880" />
+      <description><![CDATA[<p>دانلود آهنگ Adele Hello</p>]]></description>
+    </item>
+    <item>
+      <title>دانلود آهنگ بدون لینک مستقیم</title>
+      <link>https://mybia2music.com/no-direct/</link>
+      <description><![CDATA[<p>Needs a post fetch.</p>]]></description>
+    </item>
+  </channel>
+</rss>

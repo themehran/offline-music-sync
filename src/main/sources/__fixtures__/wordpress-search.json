@@ -1,0 +1,28 @@
+[
+  {
+    "id": 101,
+    "title": { "rendered": "دانلود آهنگ جدید ماکان بند به نام خوشحالم با کیفیت 320" },
+    "link": "https://musicdel.ir/macan-band-khoshhalam/",
+    "acf": {
+      "artistname": "ماکان بند",
+      "musicname": "خوشحالم",
+      "music320": "https://dl.musicdel.ir/2025/Macan%20Band%20-%20Khoshhalam%20(320).mp3",
+      "music128": "https://dl.musicdel.ir/2025/Macan%20Band%20-%20Khoshhalam%20(128).mp3"
+    },
+    "content": { "rendered": "<p>دانلود آهنگ</p>" }
+  },
+  {
+    "id": 102,
+    "title": { "rendered": "دانلود آهنگ Taylor Swift - Anti-Hero" },
+    "link": "https://musicdel.ir/taylor-swift-anti-hero/",
+    "acf": { "download_link": "https://musicdel.ir/files/Taylor%20Swift%20-%20Anti-Hero.mp3" },
+    "content": { "rendered": "" }
+  },
+  {
+    "id": 103,
+    "title": { "rendered": "دانلود آهنگ جدید محسن یگانه به نام نفس" },
+    "link": "https://musicdel.ir/mohsen-yeganeh-nafas/",
+    "acf": {},
+    "content": { "rendered": "<p>No direct link here — must fetch the post page.</p>" }
+  }
+]

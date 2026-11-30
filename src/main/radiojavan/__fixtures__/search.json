@@ -1,0 +1,41 @@
+{
+  "top": [
+    { "type": "artist", "name": "Macan Band", "id": "Macan-Band" },
+    {
+      "type": "mp3",
+      "id": "153510",
+      "title": "Macan Band - \"Heley Heley\"",
+      "song": "Heley Heley",
+      "artist": "Macan Band",
+      "duration": 193.672,
+      "link": "https://host2.media-rj.com/media/mp3/mp3-256/153510.mp3",
+      "hq_link": "https://host2.media-rj.com/media/mp3/aac-256/153510.m4a",
+      "lq_link": "https://host2.media-rj.com/media/mp3/aac-128/153510.m4a",
+      "hls_link": "https://host2.media-rj.com/media/mp3/mp3-hls/153510/playlist.m3u8",
+      "photo": "https://assets.rjassets.com/static/mp3/macan-band-heley-heley/cover.jpg",
+      "permlink": "Macan-Band-Heley-Heley"
+    }
+  ],
+  "mp3s": [
+    {
+      "id": "153510",
+      "title": "Macan Band - \"Heley Heley\"",
+      "song": "Heley Heley",
+      "artist": "Macan Band",
+      "duration": 193.672,
+      "link": "https://host2.media-rj.com/media/mp3/mp3-256/153510.mp3",
+      "hq_link": "https://host2.media-rj.com/media/mp3/aac-256/153510.m4a",
+      "lq_link": "https://host2.media-rj.com/media/mp3/aac-128/153510.m4a",
+      "hls_link": "https://host2.media-rj.com/media/mp3/mp3-hls/153510/playlist.m3u8",
+      "photo": "https://assets.rjassets.com/static/mp3/macan-band-heley-heley/cover.jpg",
+      "permlink": "Macan-Band-Heley-Heley"
+    }
+  ],
+  "playlists": [
+    {
+      "name": "By Radio Javan",
+      "playlist": { "id": "ccd3d0d1a875", "title": "Best of Macan Band", "items_count": 53 }
+    }
+  ],
+  "query": "macan band"
+}

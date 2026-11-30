@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "query": "shadmehr",
+  "data": {
+    "tracks": [
+      {
+        "id": "w1",
+        "title": "Shadmehr Aghili - To Ki Boodi",
+        "artist": "Shadmehr Aghili",
+        "url": "https://cdn.waakman.ir/mp3/shadmehr-to-ki-boodi.mp3"
+      },
+      {
+        "id": "w2",
+        "title": "Shadmehr Aghili - Taghdir",
+        "artist": "Shadmehr Aghili",
+        "stream_url": "https://cdn.waakman.ir/hls/taghdir/index.m3u8"
+      }
+    ]
+  }
+}

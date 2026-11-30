@@ -1,0 +1,23 @@
+{
+  "posts": [
+    {
+      "id": 4242,
+      "title": "Hans Zimmer - Time (Inception Soundtrack)",
+      "artist": "Hans Zimmer",
+      "permalink": "https://songsara.net/4242/hans-zimmer-time/",
+      "mp3": "https://kk.songsara.net/mp3/2021/05/Hans%20Zimmer%20-%20Time.mp3"
+    },
+    {
+      "id": 4243,
+      "title": "Daft Punk - Get Lucky",
+      "artist": "Daft Punk",
+      "link": "https://songsara.net/4243/daft-punk-get-lucky/",
+      "audio": "https://dl.songsara.net/flac/2022/Daft%20Punk%20-%20Get%20Lucky.flac"
+    },
+    {
+      "id": 4244,
+      "title": "Unknown Artist - No Direct Audio",
+      "link": "https://songsara.net/4244/no-direct/"
+    }
+  ]
+}

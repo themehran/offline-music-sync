@@ -1,0 +1,183 @@
+{
+  "top": [
+    {
+      "type": "artist",
+      "name": "Macan Band",
+      "id": "Macan-Band",
+      "query": "Macan Band",
+      "photo": "https://assets.rjassets.com/static/artists/photos/macan-band-7e1185d1dfa479c-photo.jpg",
+      "share_link": "https://rj.app/a/kGylAJbK",
+      "bg_colors": [
+        "#0f3c61",
+        "#071e30"
+      ],
+      "thumbnail": "https://assets.rjassets.com/static/artists/photos/macan-band-7e1185d1dfa479c-photo-thumb.jpg",
+      "artist_farsi": "ماکان بند"
+    },
+    {
+      "type": "artist",
+      "name": "Puzzle",
+      "id": "Puzzle",
+      "query": "Puzzle",
+      "photo": "https://assets.rjassets.com/static/artists/photos/puzzle-f2ce4b6d7ad36e7-photo.jpg",
+      "count": 761395113,
+      "count_monthly": 996182,
+      "share_link": "https://rj.app/a/debjDDvk",
+      "bg_colors": [
+        "#4e5d65",
+        "#272e32"
+      ],
+      "thumbnail": "https://assets.rjassets.com/static/artists/photos/puzzle-f2ce4b6d7ad36e7-photo-thumb.jpg",
+      "artist_farsi": "پازل"
+    }
+  ],
+  "mp3s": [
+    {
+      "id": 153510,
+      "title": "Macan Band - \"Heley Heley\"",
+      "explicit": false,
+      "link": "https://host2.media-rj.com/media/mp3/mp3-256/153510-cc8e50696fa5fa5.mp3",
+      "photo": "https://assets.rjassets.com/static/mp3/macan-band-heley-heley/10776148fc39e18.jpg",
+      "thumbnail": "https://assets.rjassets.com/static/mp3/macan-band-heley-heley/10776148fc39e18-thumb.jpg",
+      "plays": "6,511,041",
+      "artist": "Macan Band",
+      "song": "Heley Heley",
+      "photo_240": "https://assets.rjassets.com/static/mp3/macan-band-heley-heley/10776148fc39e18-photo_240x180.jpg",
+      "likes": "8,922",
+      "dislikes": "1",
+      "downloads": "6,511,041",
+      "photo_player": "https://assets.rjassets.com/static/mp3/macan-band-heley-heley/680a752451326eb-player.jpg",
+      "permlink": "Macan-Band-Heley-Heley",
+      "share_link": "https://rj.app/m/dv2PaMnq",
+      "created_at": "2025-11-07T11:15:46-05:00",
+      "type": "mp3",
+      "duration": 193.672,
+      "sample_start": 74,
+      "hls_link": "https://host2.media-rj.com/media/mp3/mp3-hls/153510-cc8e50696fa5fa5/playlist.m3u8",
+      "lq_link": "https://host2.media-rj.com/media/mp3/aac-128/153510-cc8e50696fa5fa5.m4a",
+      "hq_link": "https://host2.media-rj.com/media/mp3/aac-256/153510-cc8e50696fa5fa5.m4a",
+      "lq_hls": "https://host2.media-rj.com/media/mp3/mp3-hls/153510-cc8e50696fa5fa5/file-96k.m3u8",
+      "hq_hls": "https://host2.media-rj.com/media/mp3/mp3-hls/153510-cc8e50696fa5fa5/playlist.m3u8",
+      "lufs": -6.1,
+      "sing": true,
+      "stems": {
+        "music": "https://dxzgmlien7waz.cloudfront.net/media/stems/153510/music-153510-cc8e50696fa5fa5.m4a",
+        "vocals": "https://dxzgmlien7waz.cloudfront.net/media/stems/153510/vocals-153510-cc8e50696fa5fa5.m4a"
+      },
+      "artist_tags": [
+        "Macan Band"
+      ],
+      "bg_colors": [
+        "#2f382e",
+        "#181c17"
+      ],
+      "artist_farsi": "ماکان بند",
+      "song_farsi": "هلی هلی",
+      "background_video_url": "https://dxzgmlien7waz.cloudfront.net/media/bg_video/153510-570c99bb6adb4e3.mp4",
+      "background_video_hide_cover": true,
+      "background_video_bg_color": "#000000",
+      "background_video_overlay_color": "#000000"
+    },
+    {
+      "id": 72389,
+      "title": "Macan Band - \"Harbar In Daro\"",
+      "explicit": false,
+      "link": "https://host2.media-rj.com/media/mp3/mp3-256/72389-fa7fa889f79d7f0.mp3",
+      "photo": "https://assets.rjassets.com/static/mp3/macan-band-harbar-in-daro/b924b3cf71b86cb.jpg",
+      "thumbnail": "https://assets.rjassets.com/static/mp3/macan-band-harbar-in-daro/b924b3cf71b86cb-thumb.jpg",
+      "plays": "52,579,849",
+      "artist": "Macan Band",
+      "song": "Harbar In Daro",
+      "photo_240": "https://assets.rjassets.com/static/mp3/macan-band-harbar-in-daro/7495f17c4067201-photo_240x180.jpg",
+      "likes": "72,800",
+      "dislikes": "11,776",
+      "downloads": "52,579,849",
+      "photo_player": "https://assets.rjassets.com/static/mp3/macan-band-harbar-in-daro/ef8e7683b6a5f6f-player.jpg",
+      "permlink": "Macan-Band-Harbar-In-Daro",
+      "share_link": "https://rj.app/m/dEX6MglR",
+      "created_at": "2017-06-19T00:00:00-04:00",
+      "type": "mp3",
+      "duration": 192.522,
+      "sample_start": 30,
+      "hls_link": "https://host2.media-rj.com/media/mp3/mp3-hls/72389-fa7fa889f79d7f0/playlist.m3u8",
+      "lq_link": "https://host2.media-rj.com/media/mp3/aac-128/72389-fa7fa889f79d7f0.m4a",
+      "hq_link": "https://host2.media-rj.com/media/mp3/aac-256/72389-fa7fa889f79d7f0.m4a",
+      "lq_hls": "https://host2.media-rj.com/media/mp3/mp3-hls/72389-fa7fa889f79d7f0/file-96k.m3u8",
+      "hq_hls": "https://host2.media-rj.com/media/mp3/mp3-hls/72389-fa7fa889f79d7f0/playlist.m3u8",
+      "lufs": -7.8,
+      "sing": true,
+      "stems": {
+        "music": "https://dxzgmlien7waz.cloudfront.net/media/stems/72389/music-72389-fa7fa889f79d7f0.m4a",
+        "vocals": "https://dxzgmlien7waz.cloudfront.net/media/stems/72389/vocals-72389-fa7fa889f79d7f0.m4a"
+      },
+      "album": {
+        "id": 1877,
+        "album": "Divooneh Bazi",
+        "artist": "Macan Band",
+        "track": 12,
+        "share_link": "https://rj.app/ma/9G7QkO1K",
+        "permlink": "Macan-Band-Divooneh-Bazi"
+      },
+      "artist_tags": [
+        "Macan Band"
+      ],
+      "bg_colors": [
+        "#4b382a",
+        "#251c15"
+      ],
+      "artist_farsi": "ماکان بند",
+      "song_farsi": "هر بار این درو"
+    },
+    {
+      "id": 106554,
+      "title": "Macan Band - \"Asse Asse\"",
+      "explicit": false,
+      "link": "https://host2.media-rj.com/media/mp3/mp3-256/106554-343a134355c56c1.mp3",
+      "photo": "https://assets.rjassets.com/static/mp3/macan-band-asse-asse/a1d0f3f64479d5b.jpg",
+      "thumbnail": "https://assets.rjassets.com/static/mp3/macan-band-asse-asse/a1d0f3f64479d5b-thumb.jpg",
+      "plays": "12,129,178",
+      "artist": "Macan Band",
+      "song": "Asse Asse",
+      "photo_240": "https://assets.rjassets.com/static/mp3/macan-band-asse-asse/231b7796e895c10-photo_240x180.jpg",
+      "likes": "12,457",
+      "dislikes": "4",
+      "downloads": "12,129,178",
+      "photo_player": "https://assets.rjassets.com/static/mp3/macan-band-asse-asse/9e9b0ad8734d4de-player.jpg",
+      "permlink": "Macan-Band-Asse-Asse",
+      "share_link": "https://rj.app/m/dv2P5Prq",
+      "created_at": "2022-04-02T03:25:36-04:00",
+      "type": "mp3",
+      "duration": 166.609,
+      "sample_start": 19,
+      "hls_link": "https://host2.media-rj.com/media/mp3/mp3-hls/106554-343a134355c56c1/playlist.m3u8",
+      "lq_link": "https://host2.media-rj.com/media/mp3/aac-128/106554-343a134355c56c1.m4a",
+      "hq_link": "https://host2.media-rj.com/media/mp3/aac-256/106554-343a134355c56c1.m4a",
+      "lq_hls": "https://host2.media-rj.com/media/mp3/mp3-hls/106554-343a134355c56c1/file-96k.m3u8",
+      "hq_hls": "https://host2.media-rj.com/media/mp3/mp3-hls/106554-343a134355c56c1/playlist.m3u8",
+      "lufs": -6.3,
+      "sing": true,
+      "stems": {
+        "music": "https://dxzgmlien7waz.cloudfront.net/media/stems/106554/music-106554-343a134355c56c1.m4a",
+        "vocals": "https://dxzgmlien7waz.cloudfront.net/media/stems/106554/vocals-106554-343a134355c56c1.m4a"
+      },
+      "album": {
+        "id": 2448,
+        "album": "Naghashi",
+        "artist": "Macan Band",
+        "track": 1,
+        "share_link": "https://rj.app/ma/a7NX261W",
+        "permlink": "Macan-Band-Naghashi"
+      },
+      "artist_tags": [
+        "Macan Band"
+      ],
+      "bg_colors": [
+        "#082438",
+        "#04121c"
+      ],
+      "artist_farsi": "ماکان بند",
+      "song_farsi": "آسه آسه"
+    }
+  ],
+  "query": "macan band"
+}

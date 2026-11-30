@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Offline Music Sync">
+  <defs>
+    <linearGradient id="accent" x1="220" y1="140" x2="820" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6D5CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="#0B0D12"/>
+  <circle cx="512" cy="500" r="250" fill="none" stroke="url(#accent)" stroke-width="104"/>
+  <path d="M300 500h56l34-96 46 190 44-132 32 76h212" fill="none" stroke="#F8FAFC" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M700 664v144m0 0-64-64m64 64 64-64" fill="none" stroke="url(#accent)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

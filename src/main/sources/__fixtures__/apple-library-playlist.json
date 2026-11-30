@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "id": "p.pm-1234567890",
+      "type": "library-playlists",
+      "attributes": {
+        "name": "My Library Mix",
+        "artistName": "Mehran"
+      },
+      "relationships": {
+        "tracks": {
+          "data": [
+            {
+              "id": "i.librarytrack1",
+              "type": "library-songs",
+              "attributes": {
+                "name": "Blinding Lights",
+                "artistName": "The Weeknd",
+                "albumName": "After Hours",
+                "durationInMillis": 200040,
+                "isrc": "USUG11904206"
+              }
+            },
+            {
+              "id": "i.librarytrack2",
+              "type": "library-songs",
+              "attributes": {
+                "name": "Khoshhalam",
+                "artistName": "Macan Band",
+                "albumName": "Heley Heley",
+                "durationInMillis": 214000
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

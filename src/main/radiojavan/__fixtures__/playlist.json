@@ -1,0 +1,9 @@
+{
+  "id": "pl9000",
+  "title": "Persian Road Trip",
+  "owner": "rjdemo",
+  "items": [
+    { "id": "abc123", "name": "Khoshhalam", "artist": "Macan Band", "duration": 214, "hq_link": "https://host2.mediacon-rj.app/media/mp3/aac-256/abc123.m4a" },
+    { "id": "def456", "name": "Nafas", "artist": "Mohsen Yeganeh", "duration": 243, "link": "https://host2.mediacon-rj.app/media/mp3/320/def456.mp3" }
+  ]
+}
